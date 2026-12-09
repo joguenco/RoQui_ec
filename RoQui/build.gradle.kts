@@ -108,7 +108,7 @@ configurations
                 requested.group == "org.jetbrains.kotlin" &&
                     requested.name == "kotlin-compiler-embeddable"
             ) {
-                useVersion("2.4.21")
+                useVersion("2.3.21")
                 because("ktfmt requires Kotlin 2.x compiler")
             }
         }

@@ -74,16 +74,6 @@ class ParameterService(private val parameterRepository: CustomParameterRepositor
         return parameterRepository.findEmailSmtpConfiguration()
     }
 
-    fun getSubscription(): Date {
-        val value = parameterRepository.findValueByName("Subscription")
-        return try {
-            val suscripcionEncryptedData: String = value
-            toDate(suscripcionEncryptedData, keyProperty)
-        } catch (ex: Exception) {
-            errorDate()
-        }
-    }
-
     fun getApiKey(): String {
         return parameterRepository.findValueByName("RoQui HTTP X-API-KEY")
     }

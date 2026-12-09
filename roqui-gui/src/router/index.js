@@ -48,6 +48,12 @@ const router = createRouter({
       meta: { requiresAuth: true },
     },
     {
+      path: '/parameter/api/key',
+      name: 'api-key',
+      component: () => import('@/views/parameter/ApiKeyView.vue'),
+      meta: { requiresAuth: true },
+    },
+    {
       path: '/parameter/mail/smtp',
       name: 'mail-smtp',
       component: () => import('@/views/parameter/EmailClientSmtpView.vue'),

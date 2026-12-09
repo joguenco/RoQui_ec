@@ -12,6 +12,17 @@ parameterService.setBaseDirectory = async (baseDirectory) => {
   })
 }
 
+parameterService.getApiKey = async () => {
+  return await http.get('/roqui/v1/parameter/api/key')
+}
+
+parameterService.setApiKey = async (apiKey) => {
+  return await http.post('/roqui/v1/parameter/api/key', {
+    name: 'X-API-KEY',
+    value: apiKey,
+  })
+}
+
 parameterService.getLogoJpeg = async () => {
   const config = {
     responseType: 'blob',
