@@ -1,5 +1,5 @@
 # Verify the toolchain, compile without OpenAPI, then restore the source tree.
-$requiredGradle = "9.8.2"
+$requiredGradle = "9.9.3"
 $requiredJava = 25
 
 Set-Location -Path $PSScriptRoot

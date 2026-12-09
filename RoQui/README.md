@@ -2,8 +2,8 @@
 E-Invoicing for Ecuador developed in Kotlin with Spring Boot 4
 ## Dependencies
 - Java 25
-- Gradle 9.8.2
-- Spring Boot 4.1
+- Gradle 9.9.3
+- Spring Boot 4.2
 - MariaDB
 - PostgreSQL
 ## Libraries
@@ -31,12 +31,20 @@ gradle ktfmtFormat
 ```
 docker-compose up
 ```
-```
-docker-compose down
-```
 ## Rebuild docker images
 ```
 docker-compose up --build
+```
+## Run roqui-gui
+Go to `roqui-gui` folder and run:
+```
+pnpm dev
+```
+## Users:
+- manager: manager / m
+- checker: checker / c
+```
+docker-compose down
 ```
 ## Email Server for Development
 ```

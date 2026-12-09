@@ -2,7 +2,7 @@
 # Verify the toolchain, compile without OpenAPI, then restore the source tree.
 set -uo pipefail
 
-required_gradle="9.8.2"
+required_gradle="9.9.3"
 required_java=25
 
 cd "$(dirname "$0")" || exit 1
